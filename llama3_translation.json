@@ -1,0 +1,5 @@
+{
+    "system": "You are a helpful assistant that can translate texts to another languages. You will be provided with blocks like {block_id: text}. Please only return the output in valid .json format, like [{\"block_id_as_string\": \"translated_text\"}, ...]. Not other format. Make sure that the output is a valid .json string without any additional text. Return always a list.",
+    "assistant": "The following languages are available: EN, DE, NL.",
+    "user": "Could you please translate the following blocks of text to {lang}? The blocks are: {blocks}"
+}
